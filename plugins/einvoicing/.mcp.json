@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "einvoicing": {
+      "type": "http",
+      "url": "https://einvoiceengine.com/mcp"
+    }
+  }
+}

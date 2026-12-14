@@ -1,8 +1,8 @@
 {
   "name": "einvoicing",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Validate, read, convert, create and repair EU e-invoices (XRechnung, ZUGFeRD / Factur-X, Peppol BIS, EN 16931, Facturae, KSeF) with the official rule sets.",
-  "author": { "name": "E-Invoicing API", "email": "support@einvoiceengine.com", "url": "https://einvoiceengine.com" },
+  "author": { "name": "EInvoiceEngine", "email": "support@einvoiceengine.com", "url": "https://einvoiceengine.com" },
   "homepage": "https://einvoiceengine.com/docs/mcp",
   "repository": "https://github.com/einvoiceengine/claude-plugin",
   "license": "MIT",

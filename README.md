@@ -27,7 +27,7 @@ Create a key with the `mcp` scope at https://einvoiceengine.com/dashboard/keys. 
 | `/einvoicing:fix-invoice <file> [rejection message]` | explain a rejection and repair the file; asks before changing amounts, tax data or identifiers |
 | skill `e-invoices` | Claude uses the server whenever you ask about an e-invoice, a rule id like BR-DE-15 or a conversion |
 
-MCP tools: `validate_invoice`, `parse_invoice`, `convert_invoice`, `create_invoice`, `repair_invoice`, `get_invoice_summary`, `explain_validation_error`, `get_validation_rules`, `get_supported_formats`, `get_compliance_changes` and more. See the [MCP docs](https://einvoiceengine.com/docs/mcp).
+MCP tools: `validate_invoice`, `parse_invoice`, `convert_invoice`, `create_invoice`, `repair_invoice`, `check_inbound_invoice`, `get_invoice_summary`, `explain_validation_error`, `compare_invoice_versions`, `get_validation_receipt`, `check_invoice_release_readiness` and twelve more. See the [MCP docs](https://einvoiceengine.com/docs/mcp).
 
 ## Example
 
